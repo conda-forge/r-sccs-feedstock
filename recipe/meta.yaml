@@ -3,7 +3,7 @@
 
 package:
   name: r-sccs
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 745b9c872c3e8feb1b9f94b1168b7bfb005c0d8be459a4be1573f25b02efa733
 
 build:
-  number: 2
+  number: 3
   noarch: generic
   rpaths:
     - lib/R/lib/
